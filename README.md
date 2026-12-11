@@ -1,2 +1,2 @@
 # CerBerOx
-Documentation
+Documentation and templates for optimization

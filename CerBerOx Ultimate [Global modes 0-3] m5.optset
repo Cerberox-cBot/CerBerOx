@@ -1,0 +1,3571 @@
+﻿{
+  "parameters": [
+    {
+      "name": "c02b25309272471b89a4de3831c473c5",
+      "value": "m5",
+      "parameterType": "TimeFrame",
+      "metadata": null,
+      "optimize": false,
+      "values": [
+        "m5"
+      ]
+    },
+    {
+      "name": "BrokerName",
+      "value": "C27",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "C26",
+        "parameterType": "String",
+        "propertyName": "BrokerName",
+        "friendlyName": "Portfolio (CXY)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "System",
+      "value": "201",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "999",
+        "parameterType": "String",
+        "propertyName": "System",
+        "friendlyName": "System (000..999)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "pInitialDate",
+      "value": "21062023",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "01012000",
+        "parameterType": "String",
+        "propertyName": "pInitialDate",
+        "friendlyName": "Initial Date (ddMMyyyy)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "pExpirationDate",
+      "value": "21062023",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "01012000",
+        "parameterType": "String",
+        "propertyName": "pExpirationDate",
+        "friendlyName": "Expiration Date (ddMMyyyy)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "StartTime",
+      "value": "8",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.5,
+        "defaultValue": 1.0,
+        "parameterType": "Double",
+        "propertyName": "StartTime",
+        "friendlyName": "Start Time (00:00)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "8",
+      "step": "1"
+    },
+    {
+      "name": "pStopTime",
+      "value": "22",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.5,
+        "defaultValue": 23.0,
+        "parameterType": "Double",
+        "propertyName": "pStopTime",
+        "friendlyName": "Stop Time (00:00)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "19",
+      "max": "23",
+      "step": "1"
+    },
+    {
+      "name": "pFridayStopTime",
+      "value": "19",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.5,
+        "defaultValue": 23.0,
+        "parameterType": "Double",
+        "propertyName": "pFridayStopTime",
+        "friendlyName": "Friday Stop Time (00:00)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "14",
+      "max": "23",
+      "step": "1"
+    },
+    {
+      "name": "ProcessFrequency",
+      "value": "15",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 60,
+        "parameterType": "Integer",
+        "propertyName": "ProcessFrequency",
+        "friendlyName": "Process Frequency (s sec)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "15",
+      "max": "60",
+      "step": "15"
+    },
+    {
+      "name": "ProductionMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ProductionMode",
+        "friendlyName": "PRODUCTION Mode (yes/no)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "ExpectedAnnualReturn",
+      "value": "20",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 20.0,
+        "parameterType": "Double",
+        "propertyName": "ExpectedAnnualReturn",
+        "friendlyName": "Expected Annual Return (%)",
+        "groupName": "Global",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "19.5",
+      "max": "20.5",
+      "step": "0.1"
+    },
+    {
+      "name": "MaxSpreadLimit",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "MaxSpreadLimit",
+        "friendlyName": "Maximum Spread (pips)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.5",
+      "max": "3",
+      "step": "0.5"
+    },
+    {
+      "name": "CorrelationType",
+      "value": "0",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "CorrelationType",
+        "friendlyName": "Correlation Type (0,1,2,3)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "-5",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "CorrelationPeriod",
+      "value": "100",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 100,
+        "parameterType": "Integer",
+        "propertyName": "CorrelationPeriod",
+        "friendlyName": "Correlation Period",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "95",
+      "max": "105",
+      "step": "1"
+    },
+    {
+      "name": "CorrelationLimit",
+      "value": "0.5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.5,
+        "parameterType": "Double",
+        "propertyName": "CorrelationLimit",
+        "friendlyName": "Correlation Threshold (0..1)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.3",
+      "max": "0.9",
+      "step": "0.1"
+    },
+    {
+      "name": "RobotMode",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "RobotMode",
+        "friendlyName": "Mode (0:Buy/Sell, 1:Buy, 2:Sell, 3:Buy+Sell Simul)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "3",
+      "step": "3"
+    },
+    {
+      "name": "CloseOnProfitParam",
+      "value": "True",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "CloseOnProfitParam",
+        "friendlyName": "Close Only on Profit (yes/no)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MinProfitMoney",
+      "value": "0",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.0,
+        "parameterType": "Double",
+        "propertyName": "MinProfitMoney",
+        "friendlyName": "Minimum Profit (account currency)",
+        "groupName": "Operational",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "10",
+      "step": "0.3"
+    },
+    {
+      "name": "Leverage",
+      "value": "100",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 30.0,
+        "parameterType": "Double",
+        "propertyName": "Leverage",
+        "friendlyName": "Leverage",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "30.5",
+      "step": "0.1"
+    },
+    {
+      "name": "RatioBalance",
+      "value": "80",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 80.0,
+        "parameterType": "Double",
+        "propertyName": "RatioBalance",
+        "friendlyName": "Investment-to-Balance Ratio (%/%B)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "80.5",
+      "step": "0.1"
+    },
+    {
+      "name": "IndividualRatio",
+      "value": "100",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "IndividualRatio",
+        "friendlyName": "Investment-to-Instance Ratio (%/%B)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "10.5",
+      "step": "0.1"
+    },
+    {
+      "name": "MyCurrency",
+      "value": "True",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "MyCurrency",
+        "friendlyName": "My Currency (yes/no)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MaxVolume",
+      "value": "10000",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1000.0,
+        "defaultValue": 1000.0,
+        "parameterType": "Double",
+        "propertyName": "MaxVolume",
+        "friendlyName": "Maximum Volume (units / account currency)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "8000",
+      "max": "4000",
+      "step": "1000"
+    },
+    {
+      "name": "ImmediateMultiOrder",
+      "value": "True",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ImmediateMultiOrder",
+        "friendlyName": "Immediate Multi-Order (yes/no)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MaxOrdersNumber",
+      "value": "4",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 9,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "MaxOrdersNumber",
+        "friendlyName": "Number of Orders",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "2",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "EnableVolIncOnProfitp",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "EnableVolIncOnProfitp",
+        "friendlyName": "Enable Vol Increase on Profit (‰)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "4",
+      "step": "0.2"
+    },
+    {
+      "name": "MultiplierKa",
+      "value": "2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 1.0,
+        "parameterType": "Double",
+        "propertyName": "MultiplierKa",
+        "friendlyName": "Multiplier k*V (1..k)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1.5",
+      "max": "2",
+      "step": "0.5"
+    },
+    {
+      "name": "ActivateOrderR",
+      "value": "0.4",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 20.0,
+        "parameterType": "Double",
+        "propertyName": "ActivateOrderR",
+        "friendlyName": "Activate Order (‰)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.2",
+      "max": "4",
+      "step": "0.2"
+    },
+    {
+      "name": "SeparationCoefficient",
+      "value": "1.4",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 2.0,
+        "parameterType": "Double",
+        "propertyName": "SeparationCoefficient",
+        "friendlyName": "Separation Coefficient",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "4",
+      "step": "0.2"
+    },
+    {
+      "name": "LimitOrderMargin",
+      "value": "0",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "LimitOrderMargin",
+        "friendlyName": "Limit Order Margin (pips)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "OrderExpirationTime",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 90,
+        "parameterType": "Integer",
+        "propertyName": "OrderExpirationTime",
+        "friendlyName": "Order Expiration Time (m)",
+        "groupName": "Volume",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "30",
+      "step": "3"
+    },
+    {
+      "name": "ActFixedGuarantee",
+      "value": "0.9000000000000001",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "ActFixedGuarantee",
+        "friendlyName": "Activate Fixed Guarantee (‰)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.3",
+      "max": "1.2",
+      "step": "0.1"
+    },
+    {
+      "name": "ActDynamicGuarantee",
+      "value": "1.2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "ActDynamicGuarantee",
+        "friendlyName": "Activate Dynamic Guarantee (+‰)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "3.2",
+      "step": "0.3"
+    },
+    {
+      "name": "MinGuarantee",
+      "value": "70",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "MinGuarantee",
+        "friendlyName": "Minimum Guarantee (%gF)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "60",
+      "step": "10"
+    },
+    {
+      "name": "CoefK",
+      "value": "8.799999999999999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 1.0,
+        "parameterType": "Double",
+        "propertyName": "CoefK",
+        "friendlyName": "Growth Exp Coefficient (0.1..10)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.1",
+      "max": "6",
+      "step": "0.2"
+    },
+    {
+      "name": "CoefJ",
+      "value": "1.6",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 3.0,
+        "parameterType": "Double",
+        "propertyName": "CoefJ",
+        "friendlyName": "Cutoff Point % of MinProfit (%)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.1",
+      "max": "5",
+      "step": "0.3"
+    },
+    {
+      "name": "DynamicLimitPercent",
+      "value": "0",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 25.0,
+        "parameterType": "Double",
+        "propertyName": "DynamicLimitPercent",
+        "friendlyName": "Dynamic Limit Percentage (0..100)",
+        "groupName": "Profit Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "40",
+      "step": "10"
+    },
+    {
+      "name": "ProfitDrawdownR",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "ProfitDrawdownR",
+        "friendlyName": "Profit Drawdown (‰)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "9998.5",
+      "max": "9999.5",
+      "step": "0.1"
+    },
+    {
+      "name": "StopNConsecutiveLosses",
+      "value": "9999",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9999,
+        "parameterType": "Integer",
+        "propertyName": "StopNConsecutiveLosses",
+        "friendlyName": "Stop by N Consecutive Losses (n)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "10004",
+      "step": "1"
+    },
+    {
+      "name": "StopLossR",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "StopLossR",
+        "friendlyName": "Stop Loss (‰)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.2",
+      "max": "2.4",
+      "step": "0.2"
+    },
+    {
+      "name": "StopTypeParam",
+      "value": "0",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 4,
+        "parameterType": "Integer",
+        "propertyName": "StopTypeParam",
+        "friendlyName": "SL Type (0:warning, 1:normal, 2:inverse, 3:InvOrd+StopBot, 4:Close/StopBot, 5:SL1 for DD)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "2",
+      "step": "1"
+    },
+    {
+      "name": "SLLimitStopBot",
+      "value": "9999",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "SLLimitStopBot",
+        "friendlyName": "SL Limit Number -> Stop Bot (n)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "12",
+      "step": "1"
+    },
+    {
+      "name": "SLStaircase",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "SLStaircase",
+        "friendlyName": "SLn > SLn-1 (yes/no)",
+        "groupName": "Protection System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "DrawdownControlLevelR",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "DrawdownControlLevelR",
+        "friendlyName": "Drawdown Control Level (‰)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "2",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "DDRetracementK",
+      "value": "0.6",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.6,
+        "parameterType": "Double",
+        "propertyName": "DDRetracementK",
+        "friendlyName": "Cancel Drawdown (k=0.1..0.9)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.3",
+      "max": "0.7",
+      "step": "0.2"
+    },
+    {
+      "name": "CondicionLanzamientoOrdenDD",
+      "value": "9999",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9999,
+        "parameterType": "Integer",
+        "propertyName": "CondicionLanzamientoOrdenDD",
+        "friendlyName": "DD New Order Advance (pips)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "15",
+      "step": "1"
+    },
+    {
+      "name": "CondicionNumTicksOrdenDD",
+      "value": "2",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 2,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 2,
+        "parameterType": "Integer",
+        "propertyName": "CondicionNumTicksOrdenDD",
+        "friendlyName": "DD New Order Steps",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "2",
+      "max": "6",
+      "step": "1"
+    },
+    {
+      "name": "StopNetoDDR",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "StopNetoDDR",
+        "friendlyName": "DD Net Stop (‰ inv.)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "9999.5",
+      "step": "0.1"
+    },
+    {
+      "name": "FactorStopBrutoDD",
+      "value": "2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 2.0,
+        "parameterType": "Double",
+        "propertyName": "FactorStopBrutoDD",
+        "friendlyName": "DD Gross Stop Factor (k*Net)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "1",
+      "max": "2.5",
+      "step": "0.1"
+    },
+    {
+      "name": "AccionStopDD",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 1,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "AccionStopDD",
+        "friendlyName": "DD Stop Action (0:close, 1:close+stop bot)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "1",
+      "step": "1"
+    },
+    {
+      "name": "DuracionMaxDD",
+      "value": "9999",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.5,
+        "defaultValue": 9999.0,
+        "parameterType": "Double",
+        "propertyName": "DuracionMaxDD",
+        "friendlyName": "DD Max Duration (days)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.1",
+      "max": "10001.5",
+      "step": "0.5"
+    },
+    {
+      "name": "ObjetivoSalidaDDR",
+      "value": "0.1",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -999.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.0,
+        "parameterType": "Double",
+        "propertyName": "ObjetivoSalidaDDR",
+        "friendlyName": "DD Exit Target (‰ inv.)",
+        "groupName": "Rescue System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "4",
+      "step": "0.25"
+    },
+    {
+      "name": "SystemSwitch",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "SystemSwitch",
+        "friendlyName": "System Switch (y/n)",
+        "groupName": "Alternate System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MainSystemNumber",
+      "value": "5",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "MainSystemNumber",
+        "friendlyName": "Main System No.",
+        "groupName": "Alternate System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "-5",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "SecondarySystemNumber",
+      "value": "12",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "SecondarySystemNumber",
+        "friendlyName": "Secondary System No.",
+        "groupName": "Alternate System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "-5",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "SwitchLossLevelR",
+      "value": "25",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 25.0,
+        "parameterType": "Double",
+        "propertyName": "SwitchLossLevelR",
+        "friendlyName": "Loss Level for Switch (‰)",
+        "groupName": "Alternate System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "20",
+      "max": "30",
+      "step": "1"
+    },
+    {
+      "name": "NearbyMaxMinControl",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "NearbyMaxMinControl",
+        "friendlyName": "Nearby Max/Min Control (yes/no)",
+        "groupName": "Order Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "MaxMinCtrlMAPeriod",
+      "value": "15",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 20,
+        "parameterType": "Integer",
+        "propertyName": "MaxMinCtrlMAPeriod",
+        "friendlyName": "Reference MA Period",
+        "groupName": "Order Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "200",
+      "step": "10"
+    },
+    {
+      "name": "MaxMinCtrlMAType",
+      "value": "5",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 0,
+        "parameterType": "Enum",
+        "propertyName": "MaxMinCtrlMAType",
+        "friendlyName": "MA Type C",
+        "groupName": "Order Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "name": "MaxMinCtrlMargin",
+      "value": "2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "MaxMinCtrlMargin",
+        "friendlyName": "Margin (‰)",
+        "groupName": "Order Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "-100",
+      "max": "100",
+      "step": "5"
+    },
+    {
+      "name": "FirstBarN",
+      "value": "130",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 24,
+        "parameterType": "Integer",
+        "propertyName": "FirstBarN",
+        "friendlyName": "First Bar (n)",
+        "groupName": "Order Control",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "2000",
+      "step": "50"
+    },
+    {
+      "name": "ATRMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ATRMode",
+        "friendlyName": "Average True Range (yes/no)",
+        "groupName": "ATR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ATRLevel",
+      "value": "0.002",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.001,
+        "defaultValue": 0.002,
+        "parameterType": "Double",
+        "propertyName": "ATRLevel",
+        "friendlyName": "ATR Level (0.01..2)",
+        "groupName": "ATR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "5E-05",
+      "max": "0.005",
+      "step": "5E-05"
+    },
+    {
+      "name": "ATRSubMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ATRSubMode",
+        "friendlyName": "ATR Level > N (yes/no)",
+        "groupName": "ATR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ATRPeriod",
+      "value": "14",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 14,
+        "parameterType": "Integer",
+        "propertyName": "ATRPeriod",
+        "friendlyName": "ATR Period",
+        "groupName": "ATR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "2",
+      "max": "60",
+      "step": "3"
+    },
+    {
+      "name": "ATRMAType",
+      "value": "1",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 0,
+        "parameterType": "Enum",
+        "propertyName": "ATRMAType",
+        "friendlyName": "MA Type",
+        "groupName": "ATR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "VolumeMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "VolumeMode",
+        "friendlyName": "Volume Indicator (y/n)",
+        "groupName": "Volume System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "VolumeMethodType",
+      "value": "2",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "VolumeMethodType",
+        "friendlyName": "Volume Method Type",
+        "groupName": "Volume System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "2",
+      "step": "1"
+    },
+    {
+      "name": "ShortPeriod",
+      "value": "12",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "ShortPeriod",
+        "friendlyName": "Short Period",
+        "groupName": "Volume System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "15",
+      "step": "1"
+    },
+    {
+      "name": "LongPeriod",
+      "value": "19",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 21,
+        "parameterType": "Integer",
+        "propertyName": "LongPeriod",
+        "friendlyName": "Long Period",
+        "groupName": "Volume System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "16",
+      "max": "64",
+      "step": "2"
+    },
+    {
+      "name": "VolumeLevel",
+      "value": "0",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.0,
+        "parameterType": "Double",
+        "propertyName": "VolumeLevel",
+        "friendlyName": "Level Above/Below Zero",
+        "groupName": "Volume System",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "1000",
+      "step": "50"
+    },
+    {
+      "name": "RenkoMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "RenkoMode",
+        "friendlyName": "Renko (yes/no)",
+        "groupName": "Renko",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "RenkoPipsR",
+      "value": "10",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.05,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "RenkoPipsR",
+        "friendlyName": "Renko Rel_Pips (‰Ask)",
+        "groupName": "Renko",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.1",
+      "max": "3.1",
+      "step": "0.2"
+    },
+    {
+      "name": "RenkoTriggerBars",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 2,
+        "parameterType": "Integer",
+        "propertyName": "RenkoTriggerBars",
+        "friendlyName": "Trigger Bars (n)",
+        "groupName": "Renko",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "3",
+      "step": "1"
+    },
+    {
+      "name": "Ichimoku",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "Ichimoku",
+        "friendlyName": "Ichimoku (y/n)",
+        "groupName": "Ichimoku",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "TenkanPeriod",
+      "value": "9",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "TenkanPeriod",
+        "friendlyName": "Tenkan Period",
+        "groupName": "Ichimoku",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "9",
+      "max": "108",
+      "step": "3"
+    },
+    {
+      "name": "KijunPeriod",
+      "value": "26",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 26,
+        "parameterType": "Integer",
+        "propertyName": "KijunPeriod",
+        "friendlyName": "Kijun Period",
+        "groupName": "Ichimoku",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "26",
+      "max": "312",
+      "step": "5"
+    },
+    {
+      "name": "SenkouBPeriod",
+      "value": "52",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 52,
+        "parameterType": "Integer",
+        "propertyName": "SenkouBPeriod",
+        "friendlyName": "Senkou Span B Period",
+        "groupName": "Ichimoku",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "52",
+      "max": "624",
+      "step": "7"
+    },
+    {
+      "name": "MAModulatorMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "MAModulatorMode",
+        "friendlyName": "Modulate Sys. by MA Slope (yes/no)",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ModulationType",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "ModulationType",
+        "friendlyName": "Modulation Type (1,2,3:Slope, 4:B<m>S, 5:S<m>B 6:Bc¡mSc!m)",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "3",
+      "step": "1"
+    },
+    {
+      "name": "MWPeriods",
+      "value": "56",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "MWPeriods",
+        "friendlyName": "MA Period",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "2",
+      "max": "100",
+      "step": "3"
+    },
+    {
+      "name": "MAType",
+      "value": "1",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 0,
+        "parameterType": "Enum",
+        "propertyName": "MAType",
+        "friendlyName": "MA Type",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "Slope",
+      "value": "2.7",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9.0,
+        "parameterType": "Double",
+        "propertyName": "Slope",
+        "friendlyName": "Change Slope (pips)",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.1",
+      "max": "6.1",
+      "step": "0.2"
+    },
+    {
+      "name": "NBarSlope",
+      "value": "5",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 4,
+        "parameterType": "Integer",
+        "propertyName": "NBarSlope",
+        "friendlyName": "Slope Calc Bars (n)",
+        "groupName": "Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "2",
+      "max": "8",
+      "step": "1"
+    },
+    {
+      "name": "VidyaMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "VidyaMode",
+        "friendlyName": "Modulate Sys. VIDYA (yes/no)",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ModulationTypeV",
+      "value": "5",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "ModulationTypeV",
+        "friendlyName": "Modulation Type (1,2,3:Slope, 4:B<m>S, 5:S<m>B 6:Bc¡mSc!m)",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "4",
+      "max": "6",
+      "step": "1"
+    },
+    {
+      "name": "MWPeriodsV",
+      "value": "690",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "MWPeriodsV",
+        "friendlyName": "MA Period",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "5",
+      "max": "500",
+      "step": "5"
+    },
+    {
+      "name": "SigmaV",
+      "value": "0.2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.05,
+        "maxValue": 0.95,
+        "step": 0.05,
+        "defaultValue": 0.65,
+        "parameterType": "Double",
+        "propertyName": "SigmaV",
+        "friendlyName": "Sigma",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.15",
+      "max": "0.85",
+      "step": "0.05"
+    },
+    {
+      "name": "SlopeV",
+      "value": "0.5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 9.0,
+        "parameterType": "Double",
+        "propertyName": "SlopeV",
+        "friendlyName": "Change Slope (pips)",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.2",
+      "max": "4",
+      "step": "0.2"
+    },
+    {
+      "name": "NBarSlopeV",
+      "value": "4",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 4,
+        "parameterType": "Integer",
+        "propertyName": "NBarSlopeV",
+        "friendlyName": "Slope Calc Bars (n)",
+        "groupName": "VIDYA Modulator",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "2",
+      "max": "24",
+      "step": "2"
+    },
+    {
+      "name": "SuperTrendMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "SuperTrendMode",
+        "friendlyName": "SuperTrend (yes/no)",
+        "groupName": "SuperTrend",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "SuperTMode",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "SuperTMode",
+        "friendlyName": "Mode (1,2 or 3)",
+        "groupName": "SuperTrend",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "3",
+      "step": "1"
+    },
+    {
+      "name": "STPeriod",
+      "value": "50",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 10,
+        "parameterType": "Integer",
+        "propertyName": "STPeriod",
+        "friendlyName": "Period (p)",
+        "groupName": "SuperTrend",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "72",
+      "step": "2"
+    },
+    {
+      "name": "STMultiplier",
+      "value": "4.8999999999999995",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.1,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 3.0,
+        "parameterType": "Double",
+        "propertyName": "STMultiplier",
+        "friendlyName": "Multiplier (1..n)",
+        "groupName": "SuperTrend",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "7",
+      "step": "0.3"
+    },
+    {
+      "name": "STDistanceP",
+      "value": "0.5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 0.0,
+        "parameterType": "Double",
+        "propertyName": "STDistanceP",
+        "friendlyName": "Distance (‰Ask)",
+        "groupName": "SuperTrend",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "30",
+      "step": "0.5"
+    },
+    {
+      "name": "ADXMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ADXMode",
+        "friendlyName": "ADX (yes/no)",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ADXSubMode",
+      "value": "4",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 6,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "ADXSubMode",
+        "friendlyName": "ADX Mode (1..6)",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "ADMPeriod",
+      "value": "4",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 14,
+        "parameterType": "Integer",
+        "propertyName": "ADMPeriod",
+        "friendlyName": "ADM Period",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "56",
+      "step": "1"
+    },
+    {
+      "name": "TrendChangeLevel",
+      "value": "68",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 20,
+        "parameterType": "Integer",
+        "propertyName": "TrendChangeLevel",
+        "friendlyName": "Trend ADX Level",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "50",
+      "step": "3"
+    },
+    {
+      "name": "DIDistance",
+      "value": "5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -25.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 5.0,
+        "parameterType": "Double",
+        "propertyName": "DIDistance",
+        "friendlyName": "Minimum DI+/DI- Distance",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "-5",
+      "max": "30",
+      "step": "3"
+    },
+    {
+      "name": "ADMFloorLevel",
+      "value": "4",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 1.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 4.0,
+        "parameterType": "Double",
+        "propertyName": "ADMFloorLevel",
+        "friendlyName": "DI+- Floor Level",
+        "groupName": "Directional Movement",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "5",
+      "max": "40",
+      "step": "3"
+    },
+    {
+      "name": "STKMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "STKMode",
+        "friendlyName": "Stochastic (yes/no)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "STKSubMode",
+      "value": "5",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "STKSubMode",
+        "friendlyName": "STK Submode (1..5)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "5",
+      "step": "2"
+    },
+    {
+      "name": "KPeriod",
+      "value": "9",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "KPeriod",
+        "friendlyName": "K% Period (n..9)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "2",
+      "max": "60",
+      "step": "3"
+    },
+    {
+      "name": "KSlow",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 3,
+        "parameterType": "Integer",
+        "propertyName": "KSlow",
+        "friendlyName": "K% Slow (n..3)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "18",
+      "step": "2"
+    },
+    {
+      "name": "DPeriod",
+      "value": "9",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "DPeriod",
+        "friendlyName": "D% Period (n..9)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "37",
+      "step": "2"
+    },
+    {
+      "name": "STKMAType",
+      "value": "1",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 0,
+        "parameterType": "Enum",
+        "propertyName": "STKMAType",
+        "friendlyName": "MA Type C",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "name": "STKLevel",
+      "value": "20",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 20,
+        "parameterType": "Integer",
+        "propertyName": "STKLevel",
+        "friendlyName": "Level Above 0 (n)",
+        "groupName": "STK",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "45",
+      "step": "5"
+    },
+    {
+      "name": "RSIMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "RSIMode",
+        "friendlyName": "RSI (yes/no)",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "RSISubMode",
+      "value": "0",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 4,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "RSISubMode",
+        "friendlyName": "RSI Mode-> 0:sL, 1:bMMsL, 2:cLbDr 3:cLbD, 4:bMMsLbD)",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "RSIPeriod",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 14,
+        "parameterType": "Integer",
+        "propertyName": "RSIPeriod",
+        "friendlyName": "RSI Period",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "5",
+      "max": "29",
+      "step": "2"
+    },
+    {
+      "name": "RSILimit",
+      "value": "-45",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 15,
+        "parameterType": "Integer",
+        "propertyName": "RSILimit",
+        "friendlyName": "RSI Limit Above/Below 50",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "-30",
+      "max": "35",
+      "step": "5"
+    },
+    {
+      "name": "MRSIPeriods",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 4,
+        "parameterType": "Integer",
+        "propertyName": "MRSIPeriods",
+        "friendlyName": "RSI MA Period",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "25",
+      "step": "3"
+    },
+    {
+      "name": "RSIFirstDivBar",
+      "value": "6",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 10,
+        "parameterType": "Integer",
+        "propertyName": "RSIFirstDivBar",
+        "friendlyName": "First Div Bar (n)",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "60",
+      "step": "3"
+    },
+    {
+      "name": "RSIDivDepth",
+      "value": "90",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 90,
+        "parameterType": "Integer",
+        "propertyName": "RSIDivDepth",
+        "friendlyName": "Div Depth (n)",
+        "groupName": "RSI",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "4",
+      "max": "300",
+      "step": "6"
+    },
+    {
+      "name": "MacdMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "MacdMode",
+        "friendlyName": "MACD (yes/no)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "SignalExpiryBars",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "SignalExpiryBars",
+        "friendlyName": "Signal Expires After n Bars (1..n)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "50",
+      "step": "1"
+    },
+    {
+      "name": "MacdPeriod",
+      "value": "9",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 9,
+        "parameterType": "Integer",
+        "propertyName": "MacdPeriod",
+        "friendlyName": "Period (typ. 9)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "25",
+      "step": "1"
+    },
+    {
+      "name": "LongCycle",
+      "value": "26",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 26,
+        "parameterType": "Integer",
+        "propertyName": "LongCycle",
+        "friendlyName": "Long Cycle (typ. 26)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "26",
+      "max": "99",
+      "step": "3"
+    },
+    {
+      "name": "ShortCycle",
+      "value": "12",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 12,
+        "parameterType": "Integer",
+        "propertyName": "ShortCycle",
+        "friendlyName": "Short Cycle (typ. 12)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "4",
+      "max": "36",
+      "step": "2"
+    },
+    {
+      "name": "MacdLimit",
+      "value": "0",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.0001,
+        "defaultValue": 0.0001,
+        "parameterType": "Double",
+        "propertyName": "MacdLimit",
+        "friendlyName": "Limits (0..0.02)",
+        "groupName": "MACD",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "0.0005",
+      "step": "5E-05"
+    },
+    {
+      "name": "ChaikinMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "ChaikinMode",
+        "friendlyName": "Chaikin (yes/no)",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ChaikinSubMode",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "ChaikinSubMode",
+        "friendlyName": "Chaikin Submode (0,1)",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "1",
+      "step": "1"
+    },
+    {
+      "name": "ChaikinPeriod",
+      "value": "2",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 14,
+        "parameterType": "Integer",
+        "propertyName": "ChaikinPeriod",
+        "friendlyName": "Period (1..100)",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "60",
+      "step": "4"
+    },
+    {
+      "name": "ChaikinRatio",
+      "value": "46",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 10,
+        "parameterType": "Integer",
+        "propertyName": "ChaikinRatio",
+        "friendlyName": "Change Ratio (1..100)",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "60",
+      "step": "3"
+    },
+    {
+      "name": "ChaikinMAType",
+      "value": "7",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 2,
+        "parameterType": "Enum",
+        "propertyName": "ChaikinMAType",
+        "friendlyName": "MA Type ",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "name": "ChaikinLimitValue",
+      "value": "90",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "ChaikinLimitValue",
+        "friendlyName": "Limit Value (-100..300)",
+        "groupName": "Chaikin",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "-200",
+      "max": "300",
+      "step": "10"
+    },
+    {
+      "name": "PolMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "PolMode",
+        "friendlyName": "Polynomial (yes/no)",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "PolSubMode",
+      "value": "4",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "PolSubMode",
+        "friendlyName": "Pol Submode (0,1,2,3,4,5(BB'))",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "PolBandWidth",
+      "value": "130",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 1.0,
+        "parameterType": "Double",
+        "propertyName": "PolBandWidth",
+        "friendlyName": "Band Width (‰)",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "20",
+      "step": "1"
+    },
+    {
+      "name": "Degree",
+      "value": "1",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 3,
+        "parameterType": "Integer",
+        "propertyName": "Degree",
+        "friendlyName": "Degree",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "Period",
+      "value": "1725",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 100,
+        "parameterType": "Integer",
+        "propertyName": "Period",
+        "friendlyName": "Period",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "1440",
+      "step": "40"
+    },
+    {
+      "name": "InnerDeviation",
+      "value": "1.5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 2.0,
+        "parameterType": "Double",
+        "propertyName": "InnerDeviation",
+        "friendlyName": "Inner Deviation",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.2",
+      "max": "7",
+      "step": "0.3"
+    },
+    {
+      "name": "PolBarsBack",
+      "value": "5",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 5,
+        "parameterType": "Integer",
+        "propertyName": "PolBarsBack",
+        "friendlyName": "Bars Back (1..n)",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "10",
+      "step": "1"
+    },
+    {
+      "name": "OuterDeviationIncrement",
+      "value": "1",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 1.0,
+        "parameterType": "Double",
+        "propertyName": "OuterDeviationIncrement",
+        "friendlyName": "Outer Deviation (+pips over inner)",
+        "groupName": "Polynomial Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0.5",
+      "max": "1.5",
+      "step": "0.1"
+    },
+    {
+      "name": "HLMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "HLMode",
+        "friendlyName": "Bollinger (yes/no)",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "HLSubMode",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 4,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "HLSubMode",
+        "friendlyName": "Bollinger Submode (1..4)",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "4",
+      "step": "1"
+    },
+    {
+      "name": "HLRefPeriod",
+      "value": "7",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "HLRefPeriod",
+        "friendlyName": "Moving_avg ref Period",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "50",
+      "step": "1"
+    },
+    {
+      "name": "HRefSource",
+      "value": "High",
+      "parameterType": "DataSeries",
+      "metadata": {
+        "defaultValue": {
+          "ownerId": "00000000-0000-0000-0000-000000000000",
+          "friendlyName": "Close",
+          "isStandard": true
+        },
+        "parameterType": "DataSeries",
+        "propertyName": "HRefSource",
+        "friendlyName": "H-Moving_avg Source",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "LRefSource",
+      "value": "Low",
+      "parameterType": "DataSeries",
+      "metadata": {
+        "defaultValue": {
+          "ownerId": "00000000-0000-0000-0000-000000000000",
+          "friendlyName": "Close",
+          "isStandard": true
+        },
+        "parameterType": "DataSeries",
+        "propertyName": "LRefSource",
+        "friendlyName": "L-Moving_avg",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "HLRefMAType",
+      "value": "1",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 2,
+        "parameterType": "Enum",
+        "propertyName": "HLRefMAType",
+        "friendlyName": "Moving_avg Type",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "name": "HLPeriod",
+      "value": "16",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "HLPeriod",
+        "friendlyName": "Bollinger Period",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "2",
+      "max": "50",
+      "step": "1"
+    },
+    {
+      "name": "BollRefMAType",
+      "value": "5",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 2,
+        "parameterType": "Enum",
+        "propertyName": "BollRefMAType",
+        "friendlyName": "Bollinger Type",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "name": "InnerAmplitude",
+      "value": "0.5",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.1,
+        "defaultValue": 2.0,
+        "parameterType": "Double",
+        "propertyName": "InnerAmplitude",
+        "friendlyName": "Standard Dev.",
+        "groupName": "Bollinger Band",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.7",
+      "max": "4.4",
+      "step": "0.2"
+    },
+    {
+      "name": "OCMAMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "OCMAMode",
+        "friendlyName": "XY Averages (yes/no)",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "ShortMASource",
+      "value": "Close",
+      "parameterType": "DataSeries",
+      "metadata": {
+        "defaultValue": {
+          "ownerId": "00000000-0000-0000-0000-000000000000",
+          "friendlyName": "Close",
+          "isStandard": true
+        },
+        "parameterType": "DataSeries",
+        "propertyName": "ShortMASource",
+        "friendlyName": "Close MA Source",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "LongMASource",
+      "value": "Close",
+      "parameterType": "DataSeries",
+      "metadata": {
+        "defaultValue": {
+          "ownerId": "00000000-0000-0000-0000-000000000000",
+          "friendlyName": "Close",
+          "isStandard": true
+        },
+        "parameterType": "DataSeries",
+        "propertyName": "LongMASource",
+        "friendlyName": "Open MA Source",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MWShortPeriods",
+      "value": "16",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 8,
+        "parameterType": "Integer",
+        "propertyName": "MWShortPeriods",
+        "friendlyName": "Short MA Period",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "5",
+      "max": "100",
+      "step": "5"
+    },
+    {
+      "name": "LongMAPeriodIncrement",
+      "value": "0",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 0,
+        "parameterType": "Integer",
+        "propertyName": "LongMAPeriodIncrement",
+        "friendlyName": "Long MA Period Increment (+Short MA Period)",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "10",
+      "max": "400",
+      "step": "10"
+    },
+    {
+      "name": "LeftBarNumber",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": -2147483648,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 2,
+        "parameterType": "Integer",
+        "propertyName": "LeftBarNumber",
+        "friendlyName": "Left Bar No. (1..n)",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "5",
+      "step": "1"
+    },
+    {
+      "name": "OCMAType",
+      "value": "1",
+      "parameterType": "Enum",
+      "metadata": {
+        "enumValues": [
+          {
+            "value": 0,
+            "name": "Simple"
+          },
+          {
+            "value": 1,
+            "name": "Exponential"
+          },
+          {
+            "value": 2,
+            "name": "TimeSeries"
+          },
+          {
+            "value": 3,
+            "name": "Triangular"
+          },
+          {
+            "value": 4,
+            "name": "VIDYA"
+          },
+          {
+            "value": 5,
+            "name": "Weighted"
+          },
+          {
+            "value": 6,
+            "name": "WilderSmoothing"
+          },
+          {
+            "value": 7,
+            "name": "Hull"
+          },
+          {
+            "value": 8,
+            "name": "DoubleExponential"
+          },
+          {
+            "value": 9,
+            "name": "TripleExponential"
+          },
+          {
+            "value": 10,
+            "name": "KaufmanAdaptive"
+          }
+        ],
+        "defaultValue": 0,
+        "parameterType": "Enum",
+        "propertyName": "OCMAType",
+        "friendlyName": "MA Type ",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "values": [
+        "1",
+        "3",
+        "10"
+      ]
+    },
+    {
+      "name": "MinCrossDistanceR",
+      "value": "0",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": -1.7976931348623157E+308,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.05,
+        "defaultValue": 10.0,
+        "parameterType": "Double",
+        "propertyName": "MinCrossDistanceR",
+        "friendlyName": "Min Distance Between Crosses (‰)",
+        "groupName": "XY Moving Average",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0",
+      "max": "30",
+      "step": "1"
+    },
+    {
+      "name": "SARMode",
+      "value": "False",
+      "parameterType": "Boolean",
+      "metadata": {
+        "defaultValue": false,
+        "parameterType": "Boolean",
+        "propertyName": "SARMode",
+        "friendlyName": "SAR (yes/no)",
+        "groupName": "SAR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true
+    },
+    {
+      "name": "SARSubMode",
+      "value": "3",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 1,
+        "maxValue": 3,
+        "step": 1,
+        "defaultValue": 1,
+        "parameterType": "Integer",
+        "propertyName": "SARSubMode",
+        "friendlyName": "SAR Mode (1,2,3)",
+        "groupName": "SAR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "1",
+      "max": "3",
+      "step": "1"
+    },
+    {
+      "name": "MinAf",
+      "value": "0.005",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.001,
+        "defaultValue": 0.01,
+        "parameterType": "Double",
+        "propertyName": "MinAf",
+        "friendlyName": "Min Af (0.01..0.1)",
+        "groupName": "SAR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.005",
+      "max": "0.06",
+      "step": "0.002"
+    },
+    {
+      "name": "MaxAf",
+      "value": "0.14",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 0.01,
+        "defaultValue": 0.2,
+        "parameterType": "Double",
+        "propertyName": "MaxAf",
+        "friendlyName": "Max Af (0..0.2)",
+        "groupName": "SAR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "0.06",
+      "max": "0.22",
+      "step": "0.02"
+    },
+    {
+      "name": "SARBarsBack",
+      "value": "50",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 2,
+        "maxValue": 2147483647,
+        "step": 1,
+        "defaultValue": 2,
+        "parameterType": "Integer",
+        "propertyName": "SARBarsBack",
+        "friendlyName": "Bars Back (n)",
+        "groupName": "SAR",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": true,
+      "min": "3",
+      "max": "69",
+      "step": "3"
+    },
+    {
+      "name": "FitMinTrades",
+      "value": "220",
+      "parameterType": "Integer",
+      "metadata": {
+        "minValue": 0,
+        "maxValue": 2147483647,
+        "step": 10,
+        "defaultValue": 200,
+        "parameterType": "Integer",
+        "propertyName": "FitMinTrades",
+        "friendlyName": "Trades Minimum (n)",
+        "groupName": "Optimization Fitness",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "250",
+      "step": "10"
+    },
+    {
+      "name": "FitMaxDDExpected",
+      "value": "2",
+      "parameterType": "Double",
+      "metadata": {
+        "minValue": 0.0,
+        "maxValue": 1.7976931348623157E+308,
+        "step": 1.0,
+        "defaultValue": 30.0,
+        "parameterType": "Double",
+        "propertyName": "FitMaxDDExpected",
+        "friendlyName": "DD Maximum Expected (%)",
+        "groupName": "Optimization Fitness",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false,
+      "min": "0",
+      "max": "35",
+      "step": "1"
+    },
+    {
+      "name": "MailOrigen",
+      "value": "",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "buzon.jj@outlook.com",
+        "parameterType": "String",
+        "propertyName": "MailOrigen",
+        "friendlyName": "Email From (blank = no emails)",
+        "groupName": "Email Alerts",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    },
+    {
+      "name": "MailAvisos",
+      "value": "",
+      "parameterType": "String",
+      "metadata": {
+        "defaultValue": "mazinger.cbot@gmail.com",
+        "parameterType": "String",
+        "propertyName": "MailAvisos",
+        "friendlyName": "Email To (blank = no emails)",
+        "groupName": "Email Alerts",
+        "isValueVisibleInTitle": true,
+        "description": ""
+      },
+      "optimize": false
+    }
+  ]
+}

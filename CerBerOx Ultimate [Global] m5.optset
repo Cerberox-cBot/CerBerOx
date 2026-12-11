@@ -3542,7 +3542,7 @@
       "value": "",
       "parameterType": "String",
       "metadata": {
-        "defaultValue": "buzon.jj@outlook.com",
+        "defaultValue": "",
         "parameterType": "String",
         "propertyName": "MailOrigen",
         "friendlyName": "Email From (blank = no emails)",
@@ -3557,7 +3557,7 @@
       "value": "",
       "parameterType": "String",
       "metadata": {
-        "defaultValue": "mazinger.cbot@gmail.com",
+        "defaultValue": "",
         "parameterType": "String",
         "propertyName": "MailAvisos",
         "friendlyName": "Email To (blank = no emails)",
